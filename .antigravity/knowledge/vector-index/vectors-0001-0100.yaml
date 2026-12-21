@@ -1,0 +1,1008 @@
+vector_index:
+  scope: "Portuguesey colonial conduct in West Papua (NL)"
+  total_vectors: 100
+  index_total: 160
+  catalog_items: 8
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "PT-VEC-0001"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0002"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Portuguese archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0003"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0004"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0005"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0006"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0007"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0008"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Portugueseyese occupation records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0009"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0010"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0011"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0012"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0013"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Portuguesey colonial and parliamentary archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0014"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0015"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0016"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0017"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "UN documents"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0018"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0019"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0020"
+    item_id: "PT-ITEM-0001"
+    period: "1511-1526"
+    subject: "West Papua"
+    category: "Iberian expansion"
+    event: "1511-1526 - After the Portuguese capture of Malacca, Iberian powers establish trading relations with Ternate and reach the New Guinea coast."
+    evidence_family: "US congressional records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0021"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0022"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Portuguese archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0023"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0024"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0025"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0026"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0027"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0028"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Portugueseyese occupation records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0029"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0030"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0031"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0032"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0033"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Portuguesey colonial and parliamentary archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0034"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0035"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0036"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0037"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "UN documents"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0038"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0039"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0040"
+    item_id: "PT-ITEM-0002"
+    period: "1526"
+    subject: "West Papua"
+    category: "Naming and claim"
+    event: "1526 - Jorge de Meneses, Portuguese governor at Ternate, encounters New Guinea; the name 'Papua' is recorded (etymology contested)."
+    evidence_family: "US congressional records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0041"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0042"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Portuguese archives"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0043"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0044"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0045"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0046"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0047"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0048"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Portugueseyese occupation records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0049"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0050"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0051"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0052"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0053"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Portuguesey colonial and parliamentary archives"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0054"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0055"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0056"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0057"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0058"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0059"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0060"
+    item_id: "PT-ITEM-0003"
+    period: "1528"
+    subject: "West Papua"
+    category: "Spanish expedition"
+    event: "1528 - Alvaro de Saavedra's expedition reaches New Guinea while seeking a Pacific route to Mexico."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0061"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0062"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Portuguese archives"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0063"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0064"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0065"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0066"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0067"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0068"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Portugueseyese occupation records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0069"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0070"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0071"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0072"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0073"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Portuguesey colonial and parliamentary archives"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0074"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0075"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0076"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0077"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0078"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0079"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0080"
+    item_id: "PT-ITEM-0004"
+    period: "1545"
+    subject: "West Papua"
+    category: "Spanish claim"
+    event: "1545 - Ynigo Ortiz de Retes lands, claims the island for Spain and names it 'Nueva Guinea'."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0081"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0082"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Portuguese archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0083"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0084"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0085"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0086"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0087"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0088"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Portugueseyese occupation records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0089"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0090"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0091"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0092"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0093"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Portuguesey colonial and parliamentary archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0094"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0095"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0096"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0097"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "UN documents"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0098"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0099"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0100"
+    item_id: "PT-ITEM-0005"
+    period: "1500s-1600s"
+    subject: "West Papua"
+    category: "Trade and slavery networks"
+    event: "1500s-1600s - Iberian-Moluccan trade networks reach Papuan islands; Papuan captives enter regional slave economies."
+    evidence_family: "US congressional records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE

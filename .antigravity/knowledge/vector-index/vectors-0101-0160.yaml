@@ -1,0 +1,608 @@
+vector_index:
+  scope: "Portuguesey colonial conduct in West Papua (NL)"
+  total_vectors: 60
+  index_total: 160
+  catalog_items: 8
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "PT-VEC-0101"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0102"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Portuguese archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0103"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0104"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0105"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0106"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0107"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0108"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Portugueseyese occupation records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0109"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0110"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0111"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0112"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0113"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Portuguesey colonial and parliamentary archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0114"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0115"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0116"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0117"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "UN documents"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0118"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0119"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0120"
+    item_id: "PT-ITEM-0006"
+    period: "1606"
+    subject: "West Papua"
+    category: "Navigation and claim"
+    event: "1606 - Luis Vaez de Torres sails the strait now named after him; Spanish claims over the region are asserted on paper."
+    evidence_family: "US congressional records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0121"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0122"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Portuguese archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0123"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0124"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0125"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0126"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0127"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0128"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Portugueseyese occupation records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0129"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0130"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0131"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0132"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0133"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Portuguesey colonial and parliamentary archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0134"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0135"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0136"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0137"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "UN documents"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0138"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0139"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0140"
+    item_id: "PT-ITEM-0007"
+    period: "1600s-1700s"
+    subject: "West Papua"
+    category: "Slave raiding"
+    event: "1600s-1700s - Papuans are enslaved by Moluccan raiders and traded through Ternate and other ports; European demand is documented in the trade records."
+    evidence_family: "US congressional records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0141"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0142"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Portuguese archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0143"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0144"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0145"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0146"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0147"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0148"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Portugueseyese occupation records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0149"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0150"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0151"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0152"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0153"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Portuguesey colonial and parliamentary archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0154"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0155"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0156"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0157"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "UN documents"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0158"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0159"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PT-VEC-0160"
+    item_id: "PT-ITEM-0008"
+    period: "1700s-1800s"
+    subject: "West Papua"
+    category: "Resource extraction and trade"
+    event: "1700s-1800s - Bird of paradise skins, forest products and marine goods are traded with European and regional merchants."
+    evidence_family: "US congressional records"
+    source_anchor: "https://digitarq.arquivos.pt"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
